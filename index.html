@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一个网页</title>
+    <style>
+        /* CSS样式 - 类似VB控件的属性设置 */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 300px;
+        }
+        h1 {
+            color: #333;
+        }
+        p {
+            color: #666;
+            margin: 10px 0;
+        }
+        button {
+            background-color: #ac503b;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <!-- HTML结构 - 类似VB的窗体布局 -->
+    <div class="card">
+        <h1>🎉 闫慧慧的主页</h1>
+        <p>欢迎来到我的主页！</p>
+        <p>我正在学习编程...</p>
+        <button onclick="sayHello()">点击我</button>
+        <p id="message"></p>
+    </div>
+
+    <!-- JavaScript - 类似VB的事件代码 -->
+    <script>
+        function sayHello() {
+            // 点击按钮后执行的动作
+            document.getElementById('message').innerHTML = '你好！很高兴见到你 😊';
+        }
+    </script>
+</body>
+</html>
